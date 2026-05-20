@@ -30,6 +30,12 @@ export default defineConfig({
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'on-first-retry',
+
+    /* Opt-in slow motion for local debugging, e.g. `SLOWMO=1000 npx playwright test --headed`.
+       Inert unless SLOWMO is set, so CI runs at full speed. */
+    launchOptions: {
+      slowMo: process.env.SLOWMO ? Number(process.env.SLOWMO) : undefined,
+    },
   },
 
   /* Configure projects for major browsers */
