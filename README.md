@@ -2,6 +2,15 @@
 
 The purpose of this repo is to play around with Playwright by writing a few test cases around the TodoMVC app.
 
+## Setup
+
+```
+npm init playwright@latest
+npx playwright install
+npm install
+npx playwright test
+```
+
 ## Test Scenarios
 
 ### Happy Path
